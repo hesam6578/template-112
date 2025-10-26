@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+}
+body{
+    font-family: sans-serif;
+}
+img{
+     filter: grayscale(80%);
+}
+#header-paragraphs{
+    position: relative;
+}
+#header-butten{
+    border: none;
+}
+#header-lorems{
+    position: absolute;
+    top: 90px;
+    left: 20px;
+}
+#header-icons{
+    margin-top: 480px;
+}
+.third-main-part{
+    margin-top: 30px;
+}
+#fifth-main-part{
+    background-color: rgb(231, 231, 231);
+}
+#midle-box{
+    transform: translateY(-15px);
+}
+#midle-button{
+    padding: 15px;
+}
+#phone-number{
+    display: flex;
+    flex-direction: column;
+}
+.inputs{
+    width: 100%;
+    border-radius: 3px;
+}
+@media(max-width:760px){
+    #header-lorems{
+       display: none;
+       
+    }
+    #midle-box{
+    transform: translateY(0);
+}
+}
